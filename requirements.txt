@@ -1,0 +1,5 @@
+flask
+flask-sqlalchemy
+boto3
+botocore
+gunicorn==21.2.0
